@@ -1,4 +1,4 @@
-The coding style of this package follows [Hadley Wickham's R Style Guide](http://r-pkgs.had.co.nz/style.html) and is check using the [lintr package](https://github.com/jimhester/lintr).
+The coding style of this package follows [Hadley Wickham's R Style Guide](http://r-pkgs.had.co.nz/style.html) and is checked using the [lintr package](https://github.com/jimhester/lintr). This package covers some additions that are specific for coala.
 
 
 R6 Classes
