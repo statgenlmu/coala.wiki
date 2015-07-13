@@ -5,5 +5,5 @@ R6 Classes
 ----------
 Additionally, the following rules are used for R6 objects:
 
-* class names lower case single nouns (where possible).
+* class names lower case nouns separated by underscores.
 * class objects are the class name followed by `_class`, e.g. `sumstat_class <- R6Class("sumstat")`.
