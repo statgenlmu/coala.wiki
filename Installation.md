@@ -1,5 +1,5 @@
-Installing coala
-----------------
+Installing the package
+======================
 
 The current stable version of coala can be installed from CRAN using
 
@@ -16,6 +16,9 @@ devtools::install_github("statgenlmu/coala")
 
 this requires that the `devtools` package is installed.
 
+
+Installing optional external software
+=====================================
 
 Installing ms
 -------------
