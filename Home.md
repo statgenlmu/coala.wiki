@@ -5,6 +5,7 @@ It contains a loose collection of resources about _coala_. There isn't much here
 For Users
 ---------
 * [Installation Instructions](https://github.com/statgenlmu/coala/wiki/Installation)
+* [A list of help resources for coala](https://github.com/statgenlmu/coala/wiki/Help-Resources)
 * [Frequently Asked Questions](https://github.com/statgenlmu/coala/wiki/Frequently-Asked-Questions#from-users)
 
 
