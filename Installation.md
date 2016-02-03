@@ -45,3 +45,26 @@ should suffice to use it if Java is installed correctly.
 
 
 
+Installing __seq-gen__
+----------------------
+__Coala__ uses __seq-gen__ to simulate finite-site mutation models. On Debian based systems (e.g. Debian, Ubuntu, Linux Mint), it can be installed from the official repos using
+
+```bash
+apt-get install seq-gen
+```
+
+Coala should detect it automatically after R is restarted.
+
+On other systems, download and extract its [last version](http://tree.bio.ed.ac.uk/download.html?name=seqgen&id=85&num=1). Compile it according to the instructions in the package. On Unix systems, you can
+just execute
+
+```bash
+cd source
+make
+```
+
+You need to provide the path to the created `seq-gen` binary:
+
+```R
+activate_seqgen("path/to/seqgen/source/seq-gen")
+```
