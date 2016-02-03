@@ -1,5 +1,5 @@
-Installing the package
-======================
+Installing _coala_
+==================
 
 The current stable version of _coala_ can be installed from CRAN using
 
@@ -17,11 +17,11 @@ devtools::install_github("statgenlmu/coala")
 this requires that the _devtools_ package is installed. _Coala_ follows a continuous integration approach, so that the master brach of its GitHub repository should always contain a usable version.
 
 
-Installing optional external software
-=====================================
+Installing additional Simulators (optional)
+===========================================
 
-Installing _ms_
------------------
+_ms_
+----
 _Coala_ can use the simulator _ms_. It is included in the CRAN package _phyclust_, which can be installed with
 
 ```R
@@ -42,8 +42,8 @@ TMPDIR=/dev/shm R
 ```
 
 
-Installing _msms_
--------------------
+_msms_
+------
 If you want to simulate selection, you need to install [_msms_](http://www.mabs.at/ewing/msms/index.shtml). 
 You need to install _Java_ on your system. Then you need to download the [jar file](http://www.mabs.at/ewing/msms/msms3.2rc-b163.jar). _Coala_ can do the latter for you, so that a 
 
@@ -55,8 +55,8 @@ should suffice to use it if _Java_ is installed correctly.
 
 
 
-Installing _seq-gen_
-----------------------
+_seq-gen_
+---------
 _Coala_ uses [_seq-gen_](http://tree.bio.ed.ac.uk/software/seqgen/) to simulate finite-site mutation models. On Debian based systems (e.g. Debian, Ubuntu, Linux Mint), it can be installed from the official repos using
 
 ```bash
@@ -77,4 +77,15 @@ You need to provide the path to the created `seq-gen` binary:
 
 ```R
 activate_seqgen("path/to/seqgen/source/seq-gen")
+```
+
+
+Installing additional Summary Statistics (optional)
+===================================================
+
+__iHH__
+_Coala_ relies on the [R package _rehh_](https://cran.r-project.org/package=rehh) to calculate _iHH_ and _iHS_. Install it prior to adding _sumstat_ihh_ to a model:
+
+```R
+install.packages("rehh")
 ```
