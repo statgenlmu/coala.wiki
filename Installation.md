@@ -17,8 +17,9 @@ devtools::install_github("statgenlmu/coala")
 this requires that the _devtools_ package is installed. _Coala_ follows a continuous integration approach, so that the master brach of its GitHub repository should always contain a usable version.
 
 
-Installing additional Simulators (optional)
-===========================================
+Installing additional Simulators
+================================
+The simulator _scrm_ should work out-of-the-box. The others have to be installed.
 
 _ms_
 ----
@@ -80,12 +81,20 @@ activate_seqgen("path/to/seqgen/source/seq-gen")
 ```
 
 
-Installing additional Summary Statistics (optional)
-===================================================
+Installing additional Summary Statistics
+========================================
+Some summary statistics also need aditional software to be installed. The ones not listed here should always work. 
 
 __iHH__
+-------
 _Coala_ relies on the [R package _rehh_](https://cran.r-project.org/package=rehh) to calculate _iHH_ and _iHS_. Install it prior to adding _sumstat_ihh_ to a model:
 
 ```R
 install.packages("rehh")
 ```
+
+
+__Omega__
+---------
+Coala employs [__OmegaPlus__](http://sco.h-its.org/exelixis/web/software/omegaplus/index.html) to calculate the Omega statistic. To install it, please follow the instructions on the website and in the package. You then need to provide the path to the binary as `binary` argument of `sumstat_omega`.
+
