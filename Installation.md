@@ -1,7 +1,7 @@
 Installing the package
 ======================
 
-The current stable version of coala can be installed from CRAN using
+The current stable version of _coala_ can be installed from CRAN using
 
 ```R
 install.packages("coala")
@@ -14,46 +14,56 @@ using
 devtools::install_github("statgenlmu/coala")
 ```
 
-this requires that the `devtools` package is installed.
+this requires that the _devtools_ package is installed. _Coala_ follows a continuous integration approach, so that the master brach of its GitHub repository should always contain a usable version.
 
 
 Installing optional external software
 =====================================
 
-Installing ms
--------------
-`Coala` can use the simulator `ms`. It is included in the CRAN package `phyclust`, which can be installed with
+Installing _ms_
+-----------------
+_Coala_ can use the simulator _ms_. It is included in the CRAN package _phyclust_, which can be installed with
 
 ```R
 install.packages("phyclust")
 activate_ms()
 ```
 
-Once `phyclust` is installed, `coala` should detect it automatically, so that no further calls to `activate_ms` are needed.
+Once _phyclust_ is installed, _coala_ should detect it automatically, so that no further calls to `activate_ms` are needed. However, _coala_ will by default prefer _scrm_ to _ms_, because the first does not require temporary files. Raise _ms_' priority to change that:
+
+```
+activate_ms(priority = 500)
+```
+
+When doing so, make sure that there is enough free space on `tempdir()` for all temporary files and consider using a tempdir that resides in memory instead of on disc. On modern Linux systems, this can be done by starting R with
+
+```bash
+TMPDIR=/dev/shm R
+```
 
 
-Installing msms
----------------
-If you want to simulate selection, you need to install [`msms`](http://www.mabs.at/ewing/msms/index.shtml). 
-You need to install Java on your system. Then you need to download the [jar file](http://www.mabs.at/ewing/msms/msms3.2rc-b163.jar). Coala can do the latter for you, so that a 
+Installing _msms_
+-------------------
+If you want to simulate selection, you need to install [_msms_](http://www.mabs.at/ewing/msms/index.shtml). 
+You need to install _Java_ on your system. Then you need to download the [jar file](http://www.mabs.at/ewing/msms/msms3.2rc-b163.jar). _Coala_ can do the latter for you, so that a 
 
 ```R
 activate_msms(download = TRUE)
 ```
 
-should suffice to use it if Java is installed correctly.
+should suffice to use it if _Java_ is installed correctly.
 
 
 
-Installing __seq-gen__
+Installing _seq-gen_
 ----------------------
-__Coala__ uses __seq-gen__ to simulate finite-site mutation models. On Debian based systems (e.g. Debian, Ubuntu, Linux Mint), it can be installed from the official repos using
+_Coala_ uses [_seq-gen_](http://tree.bio.ed.ac.uk/software/seqgen/) to simulate finite-site mutation models. On Debian based systems (e.g. Debian, Ubuntu, Linux Mint), it can be installed from the official repos using
 
 ```bash
 apt-get install seq-gen
 ```
 
-Coala should detect it automatically after R is restarted.
+_Coala_ should detect it automatically after R is restarted.
 
 On other systems, download and extract its [last version](http://tree.bio.ed.ac.uk/download.html?name=seqgen&id=85&num=1). Compile it according to the instructions in the package. On Unix systems, you can
 just execute
