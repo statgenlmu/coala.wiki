@@ -9,3 +9,4 @@ Limitations of _coala_
 * It is not suitable for simulating many sequences (>= 10k) in a single model, as it supports no simulator that is optimized for large sample sizes. Take a look at [msprime](https://github.com/jeromekelleher/msprime) for such models.
 * It can employ _scrm_ to simulate long loci with a high recombination rate, but not for models that contain selection or a fixed number of mutations, as these features are not supported by _scrm_.
 * _Coala_ creates temporary files with the simulation results when conducting simulations with _ms_ and _msms_. It requires enough free disk space on the partition that contains `tempdir()` in that case.
+* Parallelization of simulations on multiple CPU-cores does not work on Windows, and should not be done when using Graphical R Interface like RStudio.
