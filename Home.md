@@ -6,6 +6,7 @@ For Users
 ---------
 * [Installation Instructions](https://github.com/statgenlmu/coala/wiki/Installation)
 * [A list of help resources for coala](https://github.com/statgenlmu/coala/wiki/Help-Resources)
+* [A list of limitations of coala](https://github.com/statgenlmu/coala/wiki/Limitations)
 * [Frequently Asked Questions](https://github.com/statgenlmu/coala/wiki/Frequently-Asked-Questions#from-users)
 
 
